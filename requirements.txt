@@ -1,0 +1,8 @@
+statsbombpy
+mplsoccer
+scikit-learn
+xgboost
+pandas
+numpy
+matplotlib
+jupyter
